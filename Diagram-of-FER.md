@@ -1,0 +1,1 @@
+![](https://github.com/alexpetrallo/SeniorProject-GANS/blob/master/FER%20Diagram.png)
